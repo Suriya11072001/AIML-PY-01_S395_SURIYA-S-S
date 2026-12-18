@@ -1,0 +1,8 @@
+{
+    "total_appointments": 110526,
+    "total_no_shows": 22319,
+    "total_attended": 88207,
+    "no_show_rate": 20.19,
+    "attendance_rate": 79.81,
+    "repeat_no_show_patients": 3226
+}

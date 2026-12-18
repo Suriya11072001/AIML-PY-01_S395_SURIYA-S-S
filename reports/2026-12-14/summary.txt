@@ -1,0 +1,46 @@
+--- Q1: OVERALL NO-SHOW ANALYSIS ---
+Total Appointments: 110526
+No-shows: 22319
+Attended: 88207
+No-show Rate: 20.19%
+
+--- Q2: TOP 10 NEIGHBOURHOODS ---
+SANTOS DUMONT | Total: 1276 | No-show: 369 | Rate: 28.92%
+SANTA CLARA | Total: 506 | No-show: 134 | Rate: 26.48%
+ITARARÉ | Total: 3514 | No-show: 923 | Rate: 26.27%
+JESUS DE NAZARETH | Total: 2853 | No-show: 696 | Rate: 24.4%
+ILHA DO PRÍNCIPE | Total: 2266 | No-show: 532 | Rate: 23.48%
+CARATOÍRA | Total: 2565 | No-show: 591 | Rate: 23.04%
+ANDORINHAS | Total: 2262 | No-show: 521 | Rate: 23.03%
+PRAIA DO SUÁ | Total: 1288 | No-show: 294 | Rate: 22.83%
+GURIGICA | Total: 2018 | No-show: 456 | Rate: 22.6%
+BENTO FERREIRA | Total: 858 | No-show: 193 | Rate: 22.49%
+
+--- Q3: SMS ANALYSIS ---
+Received | Total: 35482 | No-show: 9784 | Rate: 27.57%
+Not Received | Total: 75044 | No-show: 12535 | Rate: 16.7%
+
+--- Q4: WEEKDAY ANALYSIS ---
+Friday | Total: 19019 | No-show: 4037 | Rate: 21.23%
+Tuesday | Total: 25640 | No-show: 5152 | Rate: 20.09%
+Monday | Total: 22714 | No-show: 4690 | Rate: 20.65%
+Wednesday | Total: 25867 | No-show: 5093 | Rate: 19.69%
+Thursday | Total: 17247 | No-show: 3338 | Rate: 19.35%
+Saturday | Total: 39 | No-show: 9 | Rate: 23.08%
+
+--- Q4: AGE GROUP ANALYSIS ---
+46-65 | Total: 29640 | No-show: 5071 | Rate: 17.11%
+0-12 | Total: 21036 | No-show: 4307 | Rate: 20.47%
+66+ | Total: 13301 | No-show: 2066 | Rate: 15.53%
+13-25 | Total: 17563 | No-show: 4511 | Rate: 25.68%
+26-45 | Total: 28986 | No-show: 6364 | Rate: 21.96%
+
+--- Q5: WAITING TIME ANALYSIS ---
+Same Day | Total: 38562 | No-show: 1792 | Rate: 4.65%
+1-7 Days | Total: 32190 | No-show: 7777 | Rate: 24.16%
+8-30 Days | Total: 29396 | No-show: 9325 | Rate: 31.72%
+Above 30 Days | Total: 10378 | No-show: 3425 | Rate: 33.0%
+
+--- Q6: REPEAT NO-SHOW PATIENTS ---
+Patients with more than one no-show: 3226
+Total repeat no-show appointments: 7882
