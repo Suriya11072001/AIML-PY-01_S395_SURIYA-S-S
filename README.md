@@ -4,7 +4,7 @@
 
 | Details | Description |
 |---|---|
-| Project ID | FSA-PY-O1 |
+| Project ID | AIML-PY-O1 |
 | Project Name | Clinic No-Show Reporter |
 | Client | VitaCare Clinics |
 | Student Name | Suriya S S |
